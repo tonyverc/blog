@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { ClientRouter } from 'astro:transitions';
+import 'aos/dist/aos.css';
 
 interface Props {
   title?: string;
@@ -80,6 +81,16 @@ const {
     </style>
 
     <script>
+      import AOS from 'aos';
+      AOS.init();
+      document.addEventListener('astro:page-load', () => {
+        AOS.init({
+          duration: 800,
+          easing: 'ease-in-out',
+          once: true,
+          offset: 100,
+        })
+      })
       // Custom cursor
       const cursor = document.querySelector('.cursor-follower') as HTMLElement;
 

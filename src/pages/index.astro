@@ -14,7 +14,7 @@ const recentPosts = allBlogPosts
   .slice(0, 3);
 ---
 
-<BaseLayout title="Darkness - Web Developer & Creative Coder">
+<BaseLayout title="Blog">
   <ThreeBackground />
   <Navigation />
   <Hero />
@@ -22,8 +22,8 @@ const recentPosts = allBlogPosts
 
   <section class="recent-posts">
     <div class="container">
-      <h2 class="section-title">Recent Posts</h2>
-      <p class="section-subtitle">Latest articles from the blog</p>
+      <h2 class="section-title">Posts récents</h2>
+      <p class="section-subtitle">Derniers articles du blog</p>
       <div class="posts-grid">
         {recentPosts.map((post) => (
           <BlogCard

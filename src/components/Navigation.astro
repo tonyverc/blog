@@ -8,20 +8,20 @@ const relativePath = currentPath.replace(base.slice(0, -1), '') || '/';
 
 <nav class="nav">
   <div class="nav-container">
-    <a href={base} class="logo">DARKNESS</a>
+    <a href={base} class="logo">TN WEB CONCEPT</a>
 
     <div class="nav-links">
       <a href={base} class:list={['nav-link', { active: relativePath === '/' }]}>
-        Home
+        Accueil
       </a>
-      <a href={`${base}blog`} class:list={['nav-link', { active: relativePath.startsWith('/blog') }]}>
+      <a href={`${base}blog/`} class:list={['nav-link', { active: relativePath.startsWith('/blog') }]}>
         Blog
       </a>
-      <a href={`${base}projects`} class:list={['nav-link', { active: relativePath === '/projects' }]}>
-        Projects
+      <a href={`${base}projects/`} class:list={['nav-link', { active: relativePath === '/projects' }]}>
+        Projets
       </a>
-      <a href={`${base}about`} class:list={['nav-link', { active: relativePath === '/about' }]}>
-        About
+      <a href={`${base}about/`} class:list={['nav-link', { active: relativePath === '/about' }]}>
+        A propos
       </a>
     </div>
 
@@ -39,10 +39,10 @@ const relativePath = currentPath.replace(base.slice(0, -1), '') || '/';
 <!-- Mobile menu overlay -->
 <div class="mobile-menu" id="mobile-menu">
   <div class="mobile-menu-content">
-    <a href={base} class:list={['mobile-nav-link', { active: relativePath === '/' }]}>Home</a>
-    <a href={`${base}blog`} class:list={['mobile-nav-link', { active: relativePath.startsWith('/blog') }]}>Blog</a>
-    <a href={`${base}projects`} class:list={['mobile-nav-link', { active: relativePath === '/projects' }]}>Projects</a>
-    <a href={`${base}about`} class:list={['mobile-nav-link', { active: relativePath === '/about' }]}>About</a>
+    <a href={base} class:list={['mobile-nav-link', { active: relativePath === '/' }]}>Accueil</a>
+    <a href={`${base}blog/`} class:list={['mobile-nav-link', { active: relativePath.startsWith('/blog') }]}>Blog</a>
+    <a href={`${base}projects/`} class:list={['mobile-nav-link', { active: relativePath === '/projects' }]}>Projets</a>
+    <a href={`${base}about/`} class:list={['mobile-nav-link', { active: relativePath === '/about' }]}>A propos</a>
   </div>
 </div>
 
